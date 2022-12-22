@@ -1,1 +1,1 @@
-[Home](https://github.com/jimcan92/guessing-game-rust/wiki/_new)
+[Home](https://github.com/jimcan92/guessing-game-rust/wiki)
